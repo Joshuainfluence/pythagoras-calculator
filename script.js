@@ -1,0 +1,78 @@
+const select = document.getElementById('angle')
+select.onclick = function () {
+    selectValue = select.value
+    console.log(selectValue)
+
+    const hyp = document.querySelector('.hyp')
+    const adj = document.querySelector('.adj')
+    const opp = document.querySelector('.opp')
+
+
+
+    if (selectValue === "hyp") {
+        hyp.style.display = "block"
+        adj.style.display = "none"
+        opp.style.display = "none"
+        const button = document.querySelector('.bu')
+
+
+        button.onclick = function () {
+
+            let a = document.getElementById("hypa").value
+            let b = document.getElementById("hypb").value
+            a = Number(a)
+            b = Number(b)
+
+            if (a === 0 || b === 0) {
+                console.log("Error: Fields cannot be empty")
+                exit
+            }
+
+            let diagram = document.querySelector('.di')
+            diagram.style.display = "block"
+            let hypvalue = document.getElementById('hyp')
+            let adjvalue = document.getElementById('adj')
+            let oppvalue = document.getElementById('opp')
+
+            hypvalue.textContent = "?"
+            adjvalue.textContent = b
+            oppvalue.textContent = a
+
+            console.log(`a value is ${a}`)
+
+            let c = (a ** 2) + (b ** 2)
+            c = Math.sqrt(c)
+            console.log(`The hypotenus of is ${c}`)
+            let answer = document.querySelector('.ans')
+            answer.style.display = "flex"
+            let diagramans = document.querySelector('.dians')
+            diagramans.style.display = "flex"
+            let hypans = document.getElementById('anshyp')
+            let adjans = document.getElementById('ansadj')
+            let oppans = document.getElementById('ansopp')
+            hypans.textContent = c
+            adjans.textContent = b
+            oppans.textContent = a
+            let explanation = `Solving for Hypothenus...<br> From Pythagoras Theorem, the sum of the square of the <b>OPPosite</b> and the <b>Adjacent</b> is equal to the <b>Hypothenus</b> <br> Now we are solving for the value of the opposite ${a} and the Adjacent ${b}. <br> Hyp<sup>2</sup> = Opp<sup>2</sup> + Adj<sup>2</sup> <br> Hyp<sup>2</sup> = ${a}<sup>2</sup> + ${b}<sup>2</sup> <br> Hyp<sup>2</sup> = ${c}`
+            let explain = document.getElementById("explanation")
+            explain.innerHTML = explanation
+      
+        }
+
+    } else if (selectValue === "adj") {
+        adj.style.display = "block"
+        hyp.style.display = "none"
+        opp.style.display = "none"
+
+
+    } else if (selectValue === "opp") {
+        opp.style.display = "block"
+        hyp.style.display = "none"
+        adj.style.display = "none"
+
+    }
+
+
+
+
+}
