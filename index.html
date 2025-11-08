@@ -12,9 +12,9 @@
     <form>
         <h2>Pythagoras Calculator</h2>
         <div class="di">
-            <h2 id="hyp">3</h2>
-            <h2 id="opp">3</h2>
-            <h2 id="adj">3</h2>
+            <h2 id="hyp"></h2>
+            <h2 id="opp"></h2>
+            <h2 id="adj"></h2>
 
             <div class="hi">
             </div>
@@ -30,20 +30,25 @@
         </select>
         <!-- for opposite -->
         <div class="opp">
-            <input type="number" placeholder="Enter Hypotenus value" name="" id="a">
-            <input type="number" placeholder="Enter Adjacent value" name="" id="b">
+            <input type="number" placeholder="Enter Hypotenus value" name="" id="oppa">
+            <input type="number" placeholder="Enter Adjacent value" name="" id="oppb">
+            <button type="button" id="button">Solve</button>
+
         </div>
 
         <!-- for adj -->
         <div class="adj">
-            <input type="number" placeholder="Enter Hypotenus value" name="" id="a">
-            <input type="number" placeholder="Enter Opposite value" name="" id="b">
+            <input type="number" placeholder="Enter Hypotenus value" name="" id="adja">
+            <input type="number" placeholder="Enter Opposite value" name="" id="adjb">
+            <button type="button"  id="button">Solve</button>
+
         </div>
 
         <!-- for hyp -->
         <div class="hyp">
-            <input type="number" placeholder="Enter Opposite value" name="" id="a">
-            <input type="number" placeholder="Enter Adjacent value" name="" id="b">
+            <input type="number" placeholder="Enter Opposite value" name="" id="hypa">
+            <input type="number" placeholder="Enter Adjacent value" name="" id="hypb">
+            <button type="button" class="bu" id="button">Solve</button>
         </div>
 
 
@@ -51,10 +56,10 @@
     <!-- for display of answer -->
     <div class="ans">
         <h2>Answer</h2>
-        <div class="di">
-            <h2 id="hyp">3</h2>
-            <h2 id="opp">3</h2>
-            <h2 id="adj">3</h2>
+        <div class="dians">
+            <h2 id="anshyp"></h2>
+            <h2 id="ansopp"></h2>
+            <h2 id="ansadj"></h2>
 
             <div class="hi">
             </div>
@@ -63,6 +68,8 @@
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit magnam saepe voluptatem soluta fugit reprehenderit, enim iusto optio, et rerum possimus suscipit facilis vero deserunt. Exercitationem est explicabo in at!
         </div>
     </div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
