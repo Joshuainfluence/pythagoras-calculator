@@ -7,7 +7,10 @@ select.onclick = function () {
     const adj = document.querySelector('.adj')
     const opp = document.querySelector('.opp')
 
-    
+    const refresh = document.querySelector('.refresh')
+    refresh.onclick = () =>{
+        window.location.href = "index.html"
+    }
 
 
     if (selectValue === "hyp") {
