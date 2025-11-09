@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
 }
 
 body {
@@ -135,6 +136,37 @@ input {
     display: none;
 }
 
+.refresh {
+    padding: 1rem;
+    background: black;
+    color: green;
+    border: 1px solid green;
+    font-size: 1rem;
+    transition: 0.3s;
+    margin: 1rem;
+    /* display: none; */
+}
+
+.refresh:hover {
+    background: green;
+    color: black;
+    cursor: pointer;
+}
+
+
+.close{
+     padding: 1rem;
+    background: black;
+    color: green;
+    border: 1px solid green;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.active{
+    display: flex;
+}
+
 .view:hover {
     background: green;
     color: black;
@@ -166,7 +198,7 @@ input {
     border-style: dashed;
     color: green;
     margin-top: 1rem;
-    visibility: hidden;
+    /* visibility: hidden; */
     display: none;
 }
 
@@ -228,8 +260,14 @@ input {
     }
 
     .view{
-        display: flex;
+        /* display: flex; */
         margin: 1rem;
+    }
+
+    .ans{
+       display: none;
+       opacity: 1;
+       /* visibility: hidden; */
     }
 
 }

@@ -11,6 +11,9 @@
 <body>
     <form>
         <h2>Pythagoras Calculator</h2>
+             <div class="refresh">
+            Refresh
+        </div>
         <div class="di">
             <h2 id="hyp"></h2>
             <h2 id="opp"></h2>
@@ -28,6 +31,7 @@
             <option value="adj">Adjacent</option>
 
         </select>
+   
         <!-- for opposite -->
         <div class="opp">
             <input type="number" placeholder="Enter Hypotenus value" name="" id="oppa">
@@ -51,9 +55,10 @@
             <button type="button" class="bu" id="button">Solve</button>
         </div>
 
-        <div class="view">
+        <div class="view" data-visible="false">
             View answer
         </div>
+        
 
 
     </form>

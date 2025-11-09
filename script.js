@@ -7,6 +7,7 @@ select.onclick = function () {
     const adj = document.querySelector('.adj')
     const opp = document.querySelector('.opp')
 
+    
 
 
     if (selectValue === "hyp") {
@@ -56,7 +57,7 @@ select.onclick = function () {
             let explanation = `Solving for Hypothenus...<br> From Pythagoras Theorem, the sum of the square of the <b>OPPosite</b> and the <b>Adjacent</b> is equal to the <b>Hypothenus</b> <br> Now we are solving for the value of the Hypothenus where opposite is ${a} and the Adjacent is ${b}. <br> Hyp<sup>2</sup> = Opp<sup>2</sup> + Adj<sup>2</sup> <br> Hyp<sup>2</sup> = ${a}<sup>2</sup> + ${b}<sup>2</sup> <br> Finding the square root... <br> Hyp = ${c}`
             let explain = document.getElementById("explanation")
             explain.innerHTML = explanation
-      
+
             // return window.location.href = "index.html"
         }
 
@@ -65,7 +66,7 @@ select.onclick = function () {
         hyp.style.display = "none"
         opp.style.display = "none"
 
-         const button = document.querySelector('.buad')
+        const button = document.querySelector('.buad')
 
 
         button.onclick = function () {
@@ -95,19 +96,58 @@ select.onclick = function () {
             let c = (a ** 2) - (b ** 2)
             c = Math.sqrt(c)
             console.log(`The hypotenus of is ${c}`)
-            let answer = document.querySelector('.ans')
-            answer.style.display = "flex"
-            let diagramans = document.querySelector('.dians')
-            diagramans.style.display = "flex"
-            let hypans = document.getElementById('anshyp')
-            let adjans = document.getElementById('ansadj')
-            let oppans = document.getElementById('ansopp')
-            hypans.textContent = a
-            adjans.textContent = c
-            oppans.textContent = b
-            let explanation = `Solving for Adjacent...<br> From Pythagoras Theorem, the sum of the square of the <b>OPPosite</b> and the <b>Adjacent</b> is equal to the <b>Hypothenus</b> <br> Now we are solving for the value of the Adjacent where Hypothenus is ${a} and the Opposite is ${b}.<br> Hyp<sup>2</sup> = Opp<sup>2</sup> + Adj<sup>2</sup> <br>We are finding <b>Adj</b>  so we make it subject of the formula <br> Adj<sup>2</sup> = Hyp<sup>2</sup> - Opp<sup>2</sup> <br> Adj<sup>2</sup> = ${a}<sup>2</sup> - ${b}<sup>2</sup> <br> Finding the square root... <br> Adj = ${c}`
-            let explain = document.getElementById("explanation")
-            explain.innerHTML = explanation
+            const view = document.querySelector('.view')
+            view.style.display = "block"
+            view.onclick = function () {
+                let answer = document.querySelector('.ans')
+                //  view.classList.add("active")
+                view.classList.toggle("active")
+                const visible = view.getAttribute("data-visible")
+                if (visible === "false") {
+                    console.log("This is true")
+                    view.setAttribute("data-visible", "true")
+                    view.textContent = "Close answer"
+
+                     answer.style.display = "flex"
+                    let diagramans = document.querySelector('.dians')
+                    diagramans.style.display = "flex"
+                    let hypans = document.getElementById('anshyp')
+                    let adjans = document.getElementById('ansadj')
+                    let oppans = document.getElementById('ansopp')
+                    hypans.textContent = a
+                    adjans.textContent = c
+                    oppans.textContent = b
+                    let explanation = `Solving for Adjacent...<br> From Pythagoras Theorem, the sum of the square of the <b>OPPosite</b> and the <b>Adjacent</b> is equal to the <b>Hypothenus</b> <br> Now we are solving for the value of the Adjacent where Hypothenus is ${a} and the Opposite is ${b}.<br> Hyp<sup>2</sup> = Opp<sup>2</sup> + Adj<sup>2</sup> <br>We are finding <b>Adj</b>  so we make it subject of the formula <br> Adj<sup>2</sup> = Hyp<sup>2</sup> - Opp<sup>2</sup> <br> Adj<sup>2</sup> = ${a}<sup>2</sup> - ${b}<sup>2</sup> <br> Finding the square root... <br> Adj = ${c}`
+                    let explain = document.getElementById("explanation")
+                    explain.innerHTML = explanation
+
+
+                } else {
+                    console.log("This is false")
+                    view.setAttribute("data-visible", "false")
+                    view.textContent = "View answer"
+
+                     answer.style.display = "none"
+                    let diagramans = document.querySelector('.dians')
+                    diagramans.style.display = "none"
+
+                    
+                   
+                }
+
+                // answer.style.display = "flex"
+                // let diagramans = document.querySelector('.dians')
+                // diagramans.style.display = "flex"
+                // let hypans = document.getElementById('anshyp')
+                // let adjans = document.getElementById('ansadj')
+                // let oppans = document.getElementById('ansopp')
+                // hypans.textContent = a
+                // adjans.textContent = c
+                // oppans.textContent = b
+                // let explanation = `Solving for Adjacent...<br> From Pythagoras Theorem, the sum of the square of the <b>OPPosite</b> and the <b>Adjacent</b> is equal to the <b>Hypothenus</b> <br> Now we are solving for the value of the Adjacent where Hypothenus is ${a} and the Opposite is ${b}.<br> Hyp<sup>2</sup> = Opp<sup>2</sup> + Adj<sup>2</sup> <br>We are finding <b>Adj</b>  so we make it subject of the formula <br> Adj<sup>2</sup> = Hyp<sup>2</sup> - Opp<sup>2</sup> <br> Adj<sup>2</sup> = ${a}<sup>2</sup> - ${b}<sup>2</sup> <br> Finding the square root... <br> Adj = ${c}`
+                // let explain = document.getElementById("explanation")
+                // explain.innerHTML = explanation
+            }
         }
 
     } else if (selectValue === "opp") {
@@ -115,7 +155,7 @@ select.onclick = function () {
         hyp.style.display = "none"
         adj.style.display = "none"
 
-         const button = document.querySelector('.buop')
+        const button = document.querySelector('.buop')
 
 
         button.onclick = function () {
